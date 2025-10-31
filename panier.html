@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/panier.css">
+    <script defer src="panier.js"></script>
+    <title>Mon panier - FKBF-store</title>
+</head>
+<body>
+    
+    <header>
+        <img src="image/logo.jpg" alt="logo FKBF store" class="logo">
+        <h1>Mon panier</h1>
+        <a href="produit.html" class="cart-link">Retour aux produit</a>
+    </header>
+
+    <main>
+        <div class="cart-container">
+            <h2>Votre panier</h2>
+            <ul id="cart-list"></ul>
+            <p id="total-price">Total: 0€</p>
+            <button onclick="clearCart()">Vider le Panier</button>
+            <button onclick="goTopayment()">Payer</button>
+        </div>
+    </main>
+</body>
+</html>

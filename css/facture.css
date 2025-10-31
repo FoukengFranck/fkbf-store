@@ -1,0 +1,49 @@
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f4f4f4;
+    text-align: center;
+    margin: 0;
+    padding: 0;
+}
+
+header{
+    background-color: #007bff;
+    color: white;
+    padding: 15px;
+}
+
+h1, h2{
+    margin-bottom: 15px;
+}
+
+.produit, .commande-contenair, .facture-contenair{
+    max-width: 400px;
+    margin: 20px auto;
+    padding: 20px;
+    background: white;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    border-radius: 10px;
+}
+
+.produit{
+    margin-bottom: 20px;
+}
+
+button{
+    background-color: #28a745;
+    color: white;
+    border: none;
+    padding: 10px;
+    font-size: 1rem;
+    cursor: pointer;
+    border-radius: 5px;
+    transition: background 0.3s;
+}
+
+button:hover{
+    background-color: #218838;
+}
+
+.facture-contenair{
+    display: none;
+}

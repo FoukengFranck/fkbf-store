@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Paiement - FKFB Store</title>
+    <link rel="stylesheet" href="css/paiement.css">
+</head>
+<body>
+    <header>
+        <div class="logo-container">
+            <img src="logo.png" alt="FKFB Store" class="logo">
+        </div>
+        <h1>Information de Paiement</h1>
+    </header>
+
+    <main>
+        <section class="payment-form">
+            <h2>Produit: <span id="product-name"></span></h2>
+
+            <form id="payment-form">
+                <div class="input-group">
+                    <label for="phone">Numéro de téléphone :</label>
+                    <input type="tel" id="phone" name="phone" placeholder="Entrez votre numéro" required>
+                </div>
+
+                <div class="input-group">
+                    <label for="location">Localisation :</label>
+                    <input type="text" id="location" name="location" placeholder="Entrez votre localisation" required>
+                </div>
+
+                <div class="input-group">
+                    <label for="quantity">Quantité :</label>
+                    <input type="number" id="quantity" name="quantity" placeholder="Entrez la quantité" required min="1">
+                </div>
+
+                <button type="submit">Passer à l'achat</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2025 FKFB Store - Tous droits réservés</p>
+    </footer>
+
+    <script src="paiement.js"></script>
+</body>
+</html>

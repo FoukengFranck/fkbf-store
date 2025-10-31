@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/facture.css">
+    <title>Facturation</title>
+</head>
+<body>
+    
+    <header>
+        <h1>paiement</h1>
+    </header>
+
+    <section class="commande-contenair">
+        <h2>Informations de paiement</h2>
+
+        <form id="paiement-form">
+            <label for="nom">Nom:</label>
+            <input type="text"  id="nom" required><br>
+
+            <label for="prenom">Prenom:</label>
+            <input type="text"  id="prenom" required><br>
+
+            <label for="telephone">N° Telephone:</label>
+            <input type="tel" id="telephone" required><br>
+
+            <label for="adresse">Adresse:</label>
+            <input type="text"  id="adresse" required><br>
+
+            <p><strong>produit selectionner:</strong><span id="produit-selectionne"></span></p>
+            <p><strong>Prix:</strong>FCFA<span id="prix-selectione"></span></p>
+
+            <button type="submit">Confirmer le paiement</button>
+        </form>
+    </section>
+
+    <section class="facture-contenair" id="facture-section" style="display: none;">
+       <h2>Facture</h2>
+       <p><strong>Nom:</strong><span id="facture-nom"></span></p>
+       <p><strong>Prenom:</strong><span id="facture-prenom"></span></p> 
+       <p><strong>Telephone:</strong><span id="facture-telephone"></span></p>
+       <p><strong>Adresse:</strong><span id="facture-adresse"></span></p>
+       <p><strong>Produit:</strong><span id="facture-produit"></span></p>
+       <p><strong>Total a Payer:</strong>FCFA <span id="facture-total"></span></p>
+
+       <button onclick="imprimerFacture()">Imprimer la Facture</button>
+    </section>
+
+    <style src="paiement.js"></style>
+</body>
+</html>

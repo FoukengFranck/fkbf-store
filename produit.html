@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Produits - FKFB Store</title>
+    <link rel="stylesheet" href="css/produit.css">
+</head>
+<body>
+    <header>
+        <div class="logo-container">
+            <img src="image/logo.jpg" alt="FKFB Store" class="logo">
+        </div>
+        <div class="cart">
+         <h1>Nos Produits</h1>
+         <a href="panier.html" class="cart-link">🛒 <b>Voir le panier</b></a>
+        </div>
+    </header>
+
+    <main>
+        <section class="product-list">
+            <!-- Produit 1 -->
+            <div class="product">
+                <img src="iphone13.jpg" alt="iPhone 13" class="product-img">
+                <h3>iPhone 13</h3>
+                <p class="price">1 100 000 FCFA</p>
+                <p class="features">Mémoire: 128GB</p>
+                <button class="buy-btn" onclick="redirectToPayPage('iPhone 13')">Acheter</button>
+            </div>
+            <!-- Produit 2 -->
+            <div class="product">
+                <img src="image/iphone15 pro.jpg" alt="iPhone 12" class="product-img">
+                <h3>iPhone 12</h3>
+                <p class="price">900 000 FCFA</p>
+                <p class="features">Mémoire: 64GB</p>
+                <button class="buy-btn" onclick="redirectToPayPage('iPhone 12')"><a href="paiement.html"></a> Acheter</button>
+            </div>
+            <!-- Produit 3 -->
+            <div class="product">
+                <img src="iphone11.jpg" alt="iPhone 11" class="product-img">
+                <h3>iPhone 11</h3>
+                <p class="price">700 000 FCFA</p>
+                <p class="features">Mémoire: 64GB</p>
+                <button class="buy-btn" onclick="redirectToPayPage('iPhone 11')">Acheter</button>
+            </div>
+            <!-- Produit 4 -->
+            <div class="product">
+                <img src="iphoneSE.jpg" alt="iPhone SE" class="product-img">
+                <h3>iPhone SE</h3>
+                <p class="price">450 000 FCFA</p>
+                <p class="features">Mémoire: 64GB</p>
+                <button class="buy-btn" onclick="redirectToPayPage('iPhone SE')">Acheter</button>
+            </div>
+            <!-- Produit 5 -->
+            <div class="product">
+                <img src="image/iphone16.jpg" alt="iPhone 16" class="product-img">
+                <h3>iPhone 16</h3>
+                <p class="price">850 000 FCFA</p>
+                <p class="features">Mémoire: 128GB</p>
+                <button onclick="addToCart('iphone 16', 850000)">ajouter au panier</button>
+            </div>
+        </section>
+    </main>
+
+    <br><br><br><br>
+
+    <footer>
+        <p>© 2025 FKFB Store - Tous droits réservés</p>
+    </footer>
+
+    <script src="produit.js">
+
+        function payer(produit, prix){
+            window.location.href = 'facture.html?produit=^FCFA{encodeURICponent(produit)}&prix=FCFA{prix}';
+        }
+    </script>
+</body>
+</html>
